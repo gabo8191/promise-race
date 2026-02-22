@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Race Promise - Imagenes Aleatorias</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Galeria de Imagenes con Promise.race</h1>
+      <p class="info">
+        Cada 5 segundos se muestra una imagen aleatoria. Si tarda mas de 3
+        segundos, se muestra un placeholder.
+      </p>
+
+      <div class="image-container">
+        <img
+          id="random-image"
+          src="img/placeholder.svg"
+          alt="Imagen aleatoria"
+        />
+      </div>
+
+      <div class="status">
+        <p>Estado: <span id="status-text">Iniciando...</span></p>
+        <p>Imagen actual: <span id="current-image">-</span></p>
+        <p>Tiempo de carga: <span id="load-time">-</span></p>
+      </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/image-loader.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
